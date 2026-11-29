@@ -25,7 +25,7 @@
 #
 ######################################################################
 #
-2.3|apnic|20261128|191745||20261127|+1000
+2.3|apnic|20261129|191745||20261127|+1000
 apnic|*|asn|*|14898|summary
 apnic|*|ipv4|*|61907|summary
 apnic|*|ipv6|*|114940|summary
@@ -182552,7 +182552,7 @@ apnic|AU|asn|132451|1|20121016|allocated|A91C2CC7
 apnic|NZ|asn|132452|1|20121016|allocated|A9111318
 apnic|IN|asn|132453|1|20121016|allocated|A918EDB2
 apnic|PH|asn|132454|1|20121017|allocated|A9154B7E
-apnic|TH|asn|132455|1|20170106|allocated|A9157D13
+apnic||asn|132455|1||reserved|
 apnic|NZ|asn|132456|1|20121018|allocated|A912DF25
 apnic|NZ|asn|132457|1|20121018|allocated|A917E75D
 apnic|AU|asn|132458|1|20180130|allocated|A91BBA80
