@@ -25,10 +25,10 @@
 #
 ######################################################################
 #
-2.3|apnic|20261129|191745||20261127|+1000
-apnic|*|asn|*|14898|summary
+2.3|apnic|20261130|191752||20261129|+1000
+apnic|*|asn|*|14899|summary
 apnic|*|ipv4|*|61907|summary
-apnic|*|ipv6|*|114940|summary
+apnic|*|ipv6|*|114946|summary
 apnic|AU|ipv4|1.0.0.0|256|20110811|assigned|A91872ED
 apnic|CN|ipv4|1.0.1.0|256|20110414|allocated|A92E1062
 apnic|CN|ipv4|1.0.2.0|512|20110414|allocated|A92E1062
@@ -38128,7 +38128,7 @@ apnic|JP|ipv4|141.229.102.0|512|20261127|allocated|A92F091B
 apnic|ID|ipv4|141.229.104.0|512|20261127|assigned|A9266762
 apnic|IN|ipv4|141.229.106.0|512|20261127|allocated|A912E885
 apnic|PK|ipv4|141.229.108.0|512|20261127|allocated|A912A4CA
-apnic||ipv4|141.229.110.0|512||available|
+apnic|BD|ipv4|141.229.110.0|512|20261129|allocated|A919C3AF
 apnic||ipv4|141.229.112.0|4096||available|
 apnic||ipv4|141.229.128.0|32768||available|
 apnic|AU|ipv4|141.243.0.0|65536|20100917|allocated|A9111B00
@@ -116367,7 +116367,13 @@ apnic||ipv6|2001:df7:ef04::|46||available|
 apnic||ipv6|2001:df7:ef08::|45||available|
 apnic||ipv6|2001:df7:ef10::|44||available|
 apnic||ipv6|2001:df7:ef20::|43||available|
-apnic||ipv6|2001:df7:ef40::|42||available|
+apnic|BD|ipv6|2001:df7:ef40::|48|20261129|assigned|A919C3AF
+apnic||ipv6|2001:df7:ef41::|48||available|
+apnic||ipv6|2001:df7:ef42::|47||available|
+apnic||ipv6|2001:df7:ef44::|46||available|
+apnic||ipv6|2001:df7:ef48::|45||available|
+apnic||ipv6|2001:df7:ef50::|44||available|
+apnic||ipv6|2001:df7:ef60::|43||available|
 apnic|NP|ipv6|2001:df7:ef80::|48|20211027|assigned|A919F55C
 apnic||ipv6|2001:df7:ef81::|48||available|
 apnic||ipv6|2001:df7:ef82::|47||available|
@@ -191771,6 +191777,7 @@ apnic|BD|asn|155141|1|20261126|allocated|A91A4FD5
 apnic|ID|asn|155142|2|20261127|allocated|A9186214
 apnic|IN|asn|155144|1|20261127|allocated|A912E885
 apnic|PK|asn|155145|1|20261127|allocated|A912A4CA
-apnic||asn|155146|816||available|
+apnic|BD|asn|155146|1|20261129|allocated|A919C3AF
+apnic||asn|155147|815||available|
 apnic|HK|asn|199073|1|20230329|allocated|A91AB1C2
 apnic|KR|asn|202348|1|20221012|allocated|A9134ACE
