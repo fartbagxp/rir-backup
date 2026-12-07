@@ -25,10 +25,10 @@
 #
 ######################################################################
 #
-2.3|apnic|20261206|191900||20261205|+1000
+2.3|apnic|20261207|191906||20261206|+1000
 apnic|*|asn|*|14917|summary
 apnic|*|ipv4|*|61923|summary
-apnic|*|ipv6|*|115060|summary
+apnic|*|ipv6|*|115066|summary
 apnic|AU|ipv4|1.0.0.0|256|20110811|assigned|A91872ED
 apnic|CN|ipv4|1.0.1.0|256|20110414|allocated|A92E1062
 apnic|CN|ipv4|1.0.2.0|512|20110414|allocated|A92E1062
@@ -38149,7 +38149,7 @@ apnic|IN|ipv4|141.229.150.0|512|20261204|assigned|A9285498
 apnic|PK|ipv4|141.229.152.0|512|20261204|allocated|A91B9FE8
 apnic|PK|ipv4|141.229.154.0|512|20261205|allocated|A91BED37
 apnic|NP|ipv4|141.229.156.0|512|20261205|allocated|A91D3EFA
-apnic||ipv4|141.229.158.0|512||available|
+apnic|BD|ipv4|141.229.158.0|512|20261206|assigned|A91EE0D6
 apnic||ipv4|141.229.160.0|8192||available|
 apnic||ipv4|141.229.192.0|16384||available|
 apnic|AU|ipv4|141.243.0.0|65536|20100917|allocated|A9111B00
@@ -116655,7 +116655,13 @@ apnic||ipv6|2001:df7:fa04::|46||available|
 apnic||ipv6|2001:df7:fa08::|45||available|
 apnic||ipv6|2001:df7:fa10::|44||available|
 apnic||ipv6|2001:df7:fa20::|43||available|
-apnic||ipv6|2001:df7:fa40::|42||available|
+apnic|BD|ipv6|2001:df7:fa40::|48|20261206|assigned|A91EE0D6
+apnic||ipv6|2001:df7:fa41::|48||available|
+apnic||ipv6|2001:df7:fa42::|47||available|
+apnic||ipv6|2001:df7:fa44::|46||available|
+apnic||ipv6|2001:df7:fa48::|45||available|
+apnic||ipv6|2001:df7:fa50::|44||available|
+apnic||ipv6|2001:df7:fa60::|43||available|
 apnic|IN|ipv6|2001:df7:fa80::|48|20211103|assigned|A92E0BCA
 apnic||ipv6|2001:df7:fa81::|48||available|
 apnic||ipv6|2001:df7:fa82::|47||available|
@@ -188956,7 +188962,7 @@ apnic|SG|asn|149431|1|20220110|allocated|A916EDC2
 apnic|BD|asn|149432|1|20220111|allocated|A91309C9
 apnic|BD|asn|149433|1|20220111|allocated|A91EBA81
 apnic|PK|asn|149434|1|20261205|allocated|A91BED37
-apnic||asn|149435|1||available|
+apnic|BD|asn|149435|1|20261206|allocated|A91EE0D6
 apnic|BD|asn|149436|1|20220112|allocated|A91D46FD
 apnic|BD|asn|149437|1|20220112|allocated|A91EAB64
 apnic|IN|asn|149438|1|20260723|allocated|A91FC19D
