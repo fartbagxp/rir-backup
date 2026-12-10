@@ -4394,12 +4394,6 @@ at.dialog
     20171120	185.232.188.0/22	ALLOCATED PA
     20130307	2a00:5320::/32
 
-at.dic
-    DIC Online Wolf Ltd & Co. KG
-
-    20020102	81.16.108.0/22	ALLOCATED PA
-    20101125	2a02:2b10::/32
-
 at.digicom
     digicom)) GmbH
 
@@ -6243,7 +6237,9 @@ at.rauter
 at.rdisol
     RDI Solutions GmbH
 
+    20020102	81.16.108.0/22	ALLOCATED PA
     20210305	185.251.12.0/24	ALLOCATED PA
+    20101125	2a02:2b10::/32
     20210305	2a10:a740::/29
 
 at.redbullmediahouse
@@ -37717,6 +37713,11 @@ de.rockinghoster
     20180608	195.242.100.0/22	ALLOCATED PA
     20180608	2a04:2900::/29
 
+de.rocksolid
+    Daniel Houben trading as RockSolid Networks e.K.
+
+    20261209	2a0a:c9c0::/29
+
 de.roct
     ROCT GmbH
 
@@ -41784,8 +41785,7 @@ de.vifino
 de.vikings
     Vikings GmbH
 
-    20140509	185.57.25.0/24	ALLOCATED PA
-    20140509	185.57.26.0/23	ALLOCATED PA
+    20140509	185.57.27.0/24	ALLOCATED PA
     20170418	185.199.140.0/22	ALLOCATED PA
     20091216	2a00:1890::/29
     20170612	2a0b:2b40::/29
@@ -44859,6 +44859,7 @@ dk.noerdnet
     19920615	192.129.50.0/24	ALLOCATED PA
     20011119	80.248.138.0/23	ALLOCATED PA
     20110420	91.226.144.0/23	ALLOCATED PA
+    20140509	185.57.26.0/24	ALLOCATED PA
     20250120	91.229.203.0/24	ALLOCATED PA
     20230921	2a13:e740::/29
 
@@ -46468,6 +46469,11 @@ ee.narayana
     20210201	185.235.143.0/24	ALLOCATED PA
     20210617	185.93.7.0/24	ALLOCATED PA
     20210201	2a0d:a180::/32
+
+ee.nekoko
+    Kosmoneko OU
+
+    20261209	2a03:ea00::/29
 
 ee.nets
     Nets Estonia AS
@@ -49198,6 +49204,11 @@ es.desis
     20180504	193.111.52.0/22	ALLOCATED PA
     20180608	2a04:4ec0::/29
 
+es.deskconecta
+    DESKCONECTA CLOUD SL
+
+    20190903	45.148.176.0/23	ALLOCATED PA
+
 es.diagram
     Diagram Software Europa, S.L.
 
@@ -51553,7 +51564,7 @@ es.it-encore
     IT ENCORE TECNOLOGIA SL
 
     20130503	185.25.112.0/22	ALLOCATED PA
-    20190903	45.148.176.0/22	ALLOCATED PA
+    20190903	45.148.178.0/23	ALLOCATED PA
     20130502	2a00:7e60::/32
     20211001	2a11:61c0::/32
 
@@ -73536,6 +73547,11 @@ il.cellact-net
     20140630	185.62.120.0/22	ALLOCATED PA
     20140630	2a03:320::/32
 
+il.clickcall
+    CLICKCALL MOBILE LTD
+
+    20261209	2a0a:6700::/29
+
 il.cloud8
     Cloud 8 Cloud Computing Ltd.
 
@@ -79002,11 +79018,6 @@ ir.mousa
 
     20251118	2a0a:bc80::/29
 
-ir.mozhan3
-    Kavoshgar Rayaneh Mozhan Co.Ltd
-
-    20240819	176.120.17.0/24	ALLOCATED PA
-
 ir.mrserver
     Dadeh Gostar Sina Shiraz PJSC
 
@@ -79470,6 +79481,7 @@ ir.parswebserver
     Zarrin Amol Gozar Technology Development Company Ltd
 
     20220831	195.254.165.0/24	ALLOCATED PA
+    20240819	176.120.17.0/24	ALLOCATED PA
     20240903	91.231.222.0/24	ALLOCATED PA
 
 ir.parvaresh
@@ -91477,7 +91489,6 @@ kg.kt
 kg.lir
     LIR LLC
 
-    19921027	141.133.154.0/24	ALLOCATED PA
     20260429	2a0c:7700::/29
 
 kg.llcdata
@@ -92554,6 +92565,7 @@ kz.kolesa
 kz.lancloud
     LanCloud TOO
 
+    19921027	141.133.154.0/24	ALLOCATED PA
     19971014	157.22.222.0/23	ALLOCATED PA
     20110504	31.210.137.0/24	ALLOCATED PA
 
@@ -103055,12 +103067,6 @@ nl.hosting2go
     20160126	185.135.240.0/22	ALLOCATED PA
     20160126	2a06:f700::/29
 
-nl.hosting4real
-    Lucas Rolff trading as PerfGrid
-
-    20181107	213.184.84.0/22	ALLOCATED PA
-    20181107	2a09:3a00::/29
-
 nl.hostingconcepts
     Hosting Concepts B.V
 
@@ -107034,6 +107040,12 @@ nl.perfectcall
     20210816	194.8.135.0/24	ALLOCATED PA
     20210816	2a11:2b80::/32
 
+nl.perfgrid
+    PerfGrid B.V.
+
+    20181107	213.184.84.0/22	ALLOCATED PA
+    20181107	2a09:3a00::/29
+
 nl.perforlabs
     Perforlabs B.V.
 
@@ -107875,6 +107887,11 @@ nl.sdsk
     Stichting Digitale Snelweg Kennemerland
 
     20080526	93.191.0.0/21	ALLOCATED PA
+
+nl.seamly
+    Conversationals Development B.V.
+
+    20140509	185.57.25.0/24	ALLOCATED PA
 
 nl.secumail
     Secumail B.V.
@@ -117311,7 +117328,7 @@ pl.promarket3
     20260827	2a0d:8680::/29
 
 pl.promax
-    Przedsiebiorstwo "PROMAX" Spolka Jawna Zofia Formanek-Okroj, Wieslaw Okroj
+    PROMAX MEDIA Sp. o. o.
 
     20050817	87.248.64.0/19	ALLOCATED PA
     20070323	77.89.64.0/18	ALLOCATED PA
