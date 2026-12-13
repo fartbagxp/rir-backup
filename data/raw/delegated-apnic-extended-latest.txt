@@ -25,9 +25,9 @@
 #
 ######################################################################
 #
-2.3|apnic|20261212|192076||20261211|+1000
-apnic|*|asn|*|14941|summary
-apnic|*|ipv4|*|61941|summary
+2.3|apnic|20261213|192080||20261211|+1000
+apnic|*|asn|*|14942|summary
+apnic|*|ipv4|*|61944|summary
 apnic|*|ipv6|*|115194|summary
 apnic|AU|ipv4|1.0.0.0|256|20110811|assigned|A91872ED
 apnic|CN|ipv4|1.0.1.0|256|20110414|allocated|A92E1062
@@ -35819,7 +35819,10 @@ apnic|AU|ipv4|120.152.0.0|262144|20080409|allocated|A916A983
 apnic|AU|ipv4|120.156.0.0|131072|20080409|allocated|A916A983
 apnic|AU|ipv4|120.158.0.0|131072|20090420|allocated|A916A983
 apnic|SG|ipv4|120.160.0.0|1048576|20080414|allocated|A915392C
-apnic|SG|ipv4|120.176.0.0|524288|20080414|allocated|A915392C
+apnic|SG|ipv4|120.176.0.0|131072|20080414|allocated|A917B520
+apnic|SG|ipv4|120.178.0.0|65536|20080414|allocated|A917B520
+apnic|SG|ipv4|120.179.0.0|65536|20080414|allocated|A915392C
+apnic|SG|ipv4|120.180.0.0|262144|20080414|allocated|A915392C
 apnic|ID|ipv4|120.184.0.0|524288|20080414|allocated|A91798AD
 apnic|CN|ipv4|120.192.0.0|4194304|20080414|allocated|A91D5F3D
 apnic|AU|ipv4|121.0.0.0|2048|20061127|allocated|A91F2BD9
@@ -187332,7 +187335,8 @@ apnic|AU|asn|139785|1|20191113|allocated|A91EBDB8
 apnic|BD|asn|139786|1|20191113|allocated|A9156E6F
 apnic||asn|139787|1||reserved|
 apnic|IN|asn|139788|1|20191113|allocated|A91C36EE
-apnic||asn|139789|2||reserved|
+apnic||asn|139789|1||available|
+apnic||asn|139790|1||reserved|
 apnic|CN|asn|139791|1|20240207|allocated|A917ED5C
 apnic|BD|asn|139792|1|20191114|allocated|A912C4DB
 apnic|BD|asn|139793|1|20191114|allocated|A9190D0D
