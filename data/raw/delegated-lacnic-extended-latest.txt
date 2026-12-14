@@ -1,4 +1,4 @@
-2.3|lacnic|20261213|98019|19870101|20261212|-0300
+2.3|lacnic|20261214|98019|19870101|20261212|-0300
 lacnic|*|ipv4|*|20872|summary
 lacnic|*|ipv6|*|60468|summary
 lacnic|*|asn|*|16679|summary

@@ -25,10 +25,10 @@
 #
 ######################################################################
 #
-2.3|apnic|20261213|192080||20261211|+1000
+2.3|apnic|20261214|192085||20261213|+1000
 apnic|*|asn|*|14942|summary
 apnic|*|ipv4|*|61944|summary
-apnic|*|ipv6|*|115194|summary
+apnic|*|ipv6|*|115199|summary
 apnic|AU|ipv4|1.0.0.0|256|20110811|assigned|A91872ED
 apnic|CN|ipv4|1.0.1.0|256|20110414|allocated|A92E1062
 apnic|CN|ipv4|1.0.2.0|512|20110414|allocated|A92E1062
@@ -142862,7 +142862,12 @@ apnic||ipv6|2402:8782::|31||available|
 apnic||ipv6|2402:8784::|30||available|
 apnic||ipv6|2402:8788::|29||available|
 apnic||ipv6|2402:8790::|28||available|
-apnic||ipv6|2402:87a0::|27||available|
+apnic|BD|ipv6|2402:87a0::|32|20261213|allocated|A911FC14
+apnic||ipv6|2402:87a1::|32||available|
+apnic||ipv6|2402:87a2::|31||available|
+apnic||ipv6|2402:87a4::|30||available|
+apnic||ipv6|2402:87a8::|29||available|
+apnic||ipv6|2402:87b0::|28||available|
 apnic||ipv6|2402:87c0::|26||available|
 apnic|CN|ipv6|2402:8800::|32|20080708|allocated|A9275569
 apnic||ipv6|2402:8801::|32||available|
